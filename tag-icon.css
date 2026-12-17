@@ -1,13 +1,13 @@
 /* GENERIERT aus tags.json via "node scripts/build.mjs" - nicht von Hand editieren. */
 
-/* 4K */
-.itemTags a[href*="tag=4K&" i] {
+/* res:4k */
+.itemTags a[href*="tag=res%3A4k&" i] {
     font-size: 0 !important;
     color: transparent !important;
     background: none !important;
     padding: 0 !important;
 }
-.itemTags a[href*="tag=4K&" i]::before {
+.itemTags a[href*="tag=res%3A4k&" i]::before {
     content: "";
     display: inline-block;
     width: 25px;
@@ -16,21 +16,21 @@
     vertical-align: middle;
     margin-right: 5px;
 }
-.itemTags.focuscontainer-x > a[href*="tag=4K&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=4K&" i]:focus {
+.itemTags.focuscontainer-x > a[href*="tag=res%3A4k&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=res%3A4k&" i]:focus {
     background: none !important;
     filter: none !important;
     border: none !important;
 }
 
-/* Full HD */
-.itemTags a[href*="tag=Full%20HD&" i] {
+/* res:1080p */
+.itemTags a[href*="tag=res%3A1080p&" i] {
     font-size: 0 !important;
     color: transparent !important;
     background: none !important;
     padding: 0 !important;
 }
-.itemTags a[href*="tag=Full%20HD&" i]::before {
+.itemTags a[href*="tag=res%3A1080p&" i]::before {
     content: "";
     display: inline-block;
     width: 25px;
@@ -39,44 +39,21 @@
     vertical-align: middle;
     margin-right: 5px;
 }
-.itemTags.focuscontainer-x > a[href*="tag=Full%20HD&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=Full%20HD&" i]:focus {
+.itemTags.focuscontainer-x > a[href*="tag=res%3A1080p&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=res%3A1080p&" i]:focus {
     background: none !important;
     filter: none !important;
     border: none !important;
 }
 
-/* FHD */
-.itemTags a[href*="tag=FHD&" i] {
+/* vod:netflix */
+.itemTags a[href*="tag=vod%3Anetflix&" i] {
     font-size: 0 !important;
     color: transparent !important;
     background: none !important;
     padding: 0 !important;
 }
-.itemTags a[href*="tag=FHD&" i]::before {
-    content: "";
-    display: inline-block;
-    width: 25px;
-    height: 25px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/full-hd.png') center / contain no-repeat;
-    vertical-align: middle;
-    margin-right: 5px;
-}
-.itemTags.focuscontainer-x > a[href*="tag=FHD&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=FHD&" i]:focus {
-    background: none !important;
-    filter: none !important;
-    border: none !important;
-}
-
-/* Netflix */
-.itemTags a[href*="tag=Netflix&" i] {
-    font-size: 0 !important;
-    color: transparent !important;
-    background: none !important;
-    padding: 0 !important;
-}
-.itemTags a[href*="tag=Netflix&" i]::before {
+.itemTags a[href*="tag=vod%3Anetflix&" i]::before {
     content: "";
     display: inline-block;
     width: 38px;
@@ -85,21 +62,21 @@
     vertical-align: middle;
     margin-right: 5px;
 }
-.itemTags.focuscontainer-x > a[href*="tag=Netflix&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=Netflix&" i]:focus {
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Anetflix&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Anetflix&" i]:focus {
     background: none !important;
     filter: none !important;
     border: none !important;
 }
 
-/* Prime Video */
-.itemTags a[href*="tag=Prime%20Video&" i] {
+/* vod:amazon */
+.itemTags a[href*="tag=vod%3Aamazon&" i] {
     font-size: 0 !important;
     color: transparent !important;
     background: none !important;
     padding: 0 !important;
 }
-.itemTags a[href*="tag=Prime%20Video&" i]::before {
+.itemTags a[href*="tag=vod%3Aamazon&" i]::before {
     content: "";
     display: inline-block;
     width: 25px;
@@ -108,21 +85,21 @@
     vertical-align: middle;
     margin-right: 5px;
 }
-.itemTags.focuscontainer-x > a[href*="tag=Prime%20Video&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=Prime%20Video&" i]:focus {
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Aamazon&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Aamazon&" i]:focus {
     background: none !important;
     filter: none !important;
     border: none !important;
 }
 
-/* Disney+ */
-.itemTags a[href*="tag=Disney%2B&" i] {
+/* vod:disney */
+.itemTags a[href*="tag=vod%3Adisney&" i] {
     font-size: 0 !important;
     color: transparent !important;
     background: none !important;
     padding: 0 !important;
 }
-.itemTags a[href*="tag=Disney%2B&" i]::before {
+.itemTags a[href*="tag=vod%3Adisney&" i]::before {
     content: "";
     display: inline-block;
     width: 46px;
@@ -131,21 +108,21 @@
     vertical-align: middle;
     margin-right: 5px;
 }
-.itemTags.focuscontainer-x > a[href*="tag=Disney%2B&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=Disney%2B&" i]:focus {
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Adisney&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Adisney&" i]:focus {
     background: none !important;
     filter: none !important;
     border: none !important;
 }
 
-/* Apple TV+ */
-.itemTags a[href*="tag=Apple%20TV%2B&" i] {
+/* vod:apple */
+.itemTags a[href*="tag=vod%3Aapple&" i] {
     font-size: 0 !important;
     color: transparent !important;
     background: none !important;
     padding: 0 !important;
 }
-.itemTags a[href*="tag=Apple%20TV%2B&" i]::before {
+.itemTags a[href*="tag=vod%3Aapple&" i]::before {
     content: "";
     display: inline-block;
     width: 43px;
@@ -154,21 +131,21 @@
     vertical-align: middle;
     margin-right: 5px;
 }
-.itemTags.focuscontainer-x > a[href*="tag=Apple%20TV%2B&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=Apple%20TV%2B&" i]:focus {
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Aapple&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Aapple&" i]:focus {
     background: none !important;
     filter: none !important;
     border: none !important;
 }
 
-/* HBO Max */
-.itemTags a[href*="tag=HBO%20Max&" i] {
+/* vod:hbo */
+.itemTags a[href*="tag=vod%3Ahbo&" i] {
     font-size: 0 !important;
     color: transparent !important;
     background: none !important;
     padding: 0 !important;
 }
-.itemTags a[href*="tag=HBO%20Max&" i]::before {
+.itemTags a[href*="tag=vod%3Ahbo&" i]::before {
     content: "";
     display: inline-block;
     width: 25px;
@@ -177,21 +154,21 @@
     vertical-align: middle;
     margin-right: 5px;
 }
-.itemTags.focuscontainer-x > a[href*="tag=HBO%20Max&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=HBO%20Max&" i]:focus {
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Ahbo&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Ahbo&" i]:focus {
     background: none !important;
     filter: none !important;
     border: none !important;
 }
 
-/* Paramount+ */
-.itemTags a[href*="tag=Paramount%2B&" i] {
+/* vod:paramount */
+.itemTags a[href*="tag=vod%3Aparamount&" i] {
     font-size: 0 !important;
     color: transparent !important;
     background: none !important;
     padding: 0 !important;
 }
-.itemTags a[href*="tag=Paramount%2B&" i]::before {
+.itemTags a[href*="tag=vod%3Aparamount&" i]::before {
     content: "";
     display: inline-block;
     width: 25px;
@@ -200,44 +177,44 @@
     vertical-align: middle;
     margin-right: 5px;
 }
-.itemTags.focuscontainer-x > a[href*="tag=Paramount%2B&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=Paramount%2B&" i]:focus {
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Aparamount&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Aparamount&" i]:focus {
     background: none !important;
     filter: none !important;
     border: none !important;
 }
 
-/* RTL+ */
-.itemTags a[href*="tag=RTL%2B&" i] {
+/* vod:rtl */
+.itemTags a[href*="tag=vod%3Artl&" i] {
     font-size: 0 !important;
     color: transparent !important;
     background: none !important;
     padding: 0 !important;
 }
-.itemTags a[href*="tag=RTL%2B&" i]::before {
+.itemTags a[href*="tag=vod%3Artl&" i]::before {
     content: "";
     display: inline-block;
-    width: 136px;
-    height: 20px;
+    width: 170px;
+    height: 25px;
     background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/rtl-plus.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
-.itemTags.focuscontainer-x > a[href*="tag=RTL%2B&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=RTL%2B&" i]:focus {
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Artl&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Artl&" i]:focus {
     background: none !important;
     filter: none !important;
     border: none !important;
 }
 
-/* Joyn */
-.itemTags a[href*="tag=Joyn&" i] {
+/* vod:joyn */
+.itemTags a[href*="tag=vod%3Ajoyn&" i] {
     font-size: 0 !important;
     color: transparent !important;
     background: none !important;
     padding: 0 !important;
 }
-.itemTags a[href*="tag=Joyn&" i]::before {
+.itemTags a[href*="tag=vod%3Ajoyn&" i]::before {
     content: "";
     display: inline-block;
     width: 82px;
@@ -246,21 +223,21 @@
     vertical-align: middle;
     margin-right: 5px;
 }
-.itemTags.focuscontainer-x > a[href*="tag=Joyn&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=Joyn&" i]:focus {
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Ajoyn&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Ajoyn&" i]:focus {
     background: none !important;
     filter: none !important;
     border: none !important;
 }
 
-/* ARD */
-.itemTags a[href*="tag=ARD&" i] {
+/* vod:ard */
+.itemTags a[href*="tag=vod%3Aard&" i] {
     font-size: 0 !important;
     color: transparent !important;
     background: none !important;
     padding: 0 !important;
 }
-.itemTags a[href*="tag=ARD&" i]::before {
+.itemTags a[href*="tag=vod%3Aard&" i]::before {
     content: "";
     display: inline-block;
     width: 54px;
@@ -269,21 +246,21 @@
     vertical-align: middle;
     margin-right: 5px;
 }
-.itemTags.focuscontainer-x > a[href*="tag=ARD&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=ARD&" i]:focus {
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Aard&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Aard&" i]:focus {
     background: none !important;
     filter: none !important;
     border: none !important;
 }
 
-/* ZDF */
-.itemTags a[href*="tag=ZDF&" i] {
+/* vod:zdf */
+.itemTags a[href*="tag=vod%3Azdf&" i] {
     font-size: 0 !important;
     color: transparent !important;
     background: none !important;
     padding: 0 !important;
 }
-.itemTags a[href*="tag=ZDF&" i]::before {
+.itemTags a[href*="tag=vod%3Azdf&" i]::before {
     content: "";
     display: inline-block;
     width: 42px;
@@ -292,21 +269,21 @@
     vertical-align: middle;
     margin-right: 5px;
 }
-.itemTags.focuscontainer-x > a[href*="tag=ZDF&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=ZDF&" i]:focus {
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Azdf&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Azdf&" i]:focus {
     background: none !important;
     filter: none !important;
     border: none !important;
 }
 
-/* WOW */
-.itemTags a[href*="tag=WOW&" i] {
+/* vod:wow */
+.itemTags a[href*="tag=vod%3Awow&" i] {
     font-size: 0 !important;
     color: transparent !important;
     background: none !important;
     padding: 0 !important;
 }
-.itemTags a[href*="tag=WOW&" i]::before {
+.itemTags a[href*="tag=vod%3Awow&" i]::before {
     content: "";
     display: inline-block;
     width: 87px;
@@ -315,21 +292,21 @@
     vertical-align: middle;
     margin-right: 5px;
 }
-.itemTags.focuscontainer-x > a[href*="tag=WOW&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=WOW&" i]:focus {
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Awow&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Awow&" i]:focus {
     background: none !important;
     filter: none !important;
     border: none !important;
 }
 
-/* Strong8K */
-.itemTags a[href*="tag=Strong8K&" i] {
+/* vod:strong8k */
+.itemTags a[href*="tag=vod%3Astrong8k&" i] {
     font-size: 0 !important;
     color: transparent !important;
     background: none !important;
     padding: 0 !important;
 }
-.itemTags a[href*="tag=Strong8K&" i]::before {
+.itemTags a[href*="tag=vod%3Astrong8k&" i]::before {
     content: "";
     display: inline-block;
     width: 25px;
@@ -338,8 +315,8 @@
     vertical-align: middle;
     margin-right: 5px;
 }
-.itemTags.focuscontainer-x > a[href*="tag=Strong8K&" i]:hover,
-.itemTags.focuscontainer-x > a[href*="tag=Strong8K&" i]:focus {
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Astrong8k&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=vod%3Astrong8k&" i]:focus {
     background: none !important;
     filter: none !important;
     border: none !important;
