@@ -1,0 +1,346 @@
+/* GENERIERT aus tags.json via "node scripts/build.mjs" - nicht von Hand editieren. */
+
+/* 4K */
+.itemTags a[href*="tag=4K&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=4K&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/4k.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=4K&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=4K&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
+
+/* Full HD */
+.itemTags a[href*="tag=Full%20HD&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=Full%20HD&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/full-hd.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=Full%20HD&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=Full%20HD&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
+
+/* FHD */
+.itemTags a[href*="tag=FHD&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=FHD&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/full-hd.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=FHD&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=FHD&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
+
+/* Netflix */
+.itemTags a[href*="tag=Netflix&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=Netflix&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 38px;
+    height: 25px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/netflix.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=Netflix&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=Netflix&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
+
+/* Prime Video */
+.itemTags a[href*="tag=Prime%20Video&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=Prime%20Video&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/prime-video.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=Prime%20Video&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=Prime%20Video&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
+
+/* Disney+ */
+.itemTags a[href*="tag=Disney%2B&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=Disney%2B&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 46px;
+    height: 25px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/disney-plus.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=Disney%2B&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=Disney%2B&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
+
+/* Apple TV+ */
+.itemTags a[href*="tag=Apple%20TV%2B&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=Apple%20TV%2B&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 43px;
+    height: 25px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/apple-tv-plus.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=Apple%20TV%2B&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=Apple%20TV%2B&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
+
+/* HBO Max */
+.itemTags a[href*="tag=HBO%20Max&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=HBO%20Max&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/hbo-max.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=HBO%20Max&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=HBO%20Max&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
+
+/* Paramount+ */
+.itemTags a[href*="tag=Paramount%2B&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=Paramount%2B&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/paramount-plus.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=Paramount%2B&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=Paramount%2B&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
+
+/* RTL+ */
+.itemTags a[href*="tag=RTL%2B&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=RTL%2B&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 136px;
+    height: 20px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/rtl-plus.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=RTL%2B&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=RTL%2B&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
+
+/* Joyn */
+.itemTags a[href*="tag=Joyn&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=Joyn&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 82px;
+    height: 25px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/joyn.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=Joyn&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=Joyn&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
+
+/* ARD */
+.itemTags a[href*="tag=ARD&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=ARD&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 54px;
+    height: 25px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/ard.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=ARD&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=ARD&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
+
+/* ZDF */
+.itemTags a[href*="tag=ZDF&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=ZDF&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 42px;
+    height: 25px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/zdf.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=ZDF&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=ZDF&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
+
+/* WOW */
+.itemTags a[href*="tag=WOW&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=WOW&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 87px;
+    height: 25px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/wow.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=WOW&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=WOW&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
+
+/* Strong8K */
+.itemTags a[href*="tag=Strong8K&" i] {
+    font-size: 0 !important;
+    color: transparent !important;
+    background: none !important;
+    padding: 0 !important;
+}
+.itemTags a[href*="tag=Strong8K&" i]::before {
+    content: "";
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/strong8k.png') center / contain no-repeat;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.itemTags.focuscontainer-x > a[href*="tag=Strong8K&" i]:hover,
+.itemTags.focuscontainer-x > a[href*="tag=Strong8K&" i]:focus {
+    background: none !important;
+    filter: none !important;
+    border: none !important;
+}
