@@ -1,6 +1,6 @@
 {
   "baseUrl": "https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons",
-  "defaultHeight": 25,
+  "defaultHeight": 50,
   "output": "tag-icon.css",
   "tags": {
     "res:4k": "4k.png",
