@@ -6,7 +6,8 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const config = JSON.parse(readFileSync(join(root, "tags.json"), "utf8"));
 const defaultHeight = config.defaultHeight ?? 25;
-const baseUrl = config.baseUrl.replace(/\/$/, "");
+// Ohne baseUrl: relative Pfade (relativ zur CSS-Datei). So gehoeren CSS und Icons am CDN immer zur selben Version.
+const baseUrl = config.baseUrl ? config.baseUrl.replace(/\/$/, "") : "icons";
 
 // Breite aus den PNG-Abmessungen (IHDR) berechnen, damit nichts verzerrt wird.
 function pngSize(file) {

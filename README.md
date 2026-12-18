@@ -9,8 +9,21 @@ Inspiriert von [Druidblack/jellyfin-icon-metadata](https://github.com/Druidblack
 `Dashboard -> Allgemein -> Benutzerdefinierter CSS-Code`:
 
 ```css
-@import url("https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/tag-icon.css");
+@import url("https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@v1.0.0/tag-icon.css");
 ```
+
+`@v1.0.0` ist ein Release-Tag. jsDelivr cached Tags dauerhaft und unveränderlich, `@main` dagegen bis zu 12 h (der Browser zusätzlich 7 Tage) - Änderungen kämen dort verzögert an. Die Icons werden mit relativen Pfaden eingebunden, CSS und Icons kommen also immer aus derselben Version.
+
+## Neue Version veröffentlichen
+
+Nach dem Push auf `main` warten, bis die GitHub Action `tag-icon.css` neu gebaut hat (`git pull`), dann:
+
+```powershell
+git tag v1.0.1
+git push origin v1.0.1
+```
+
+Danach in Jellyfin die Versionsnummer in der `@import`-URL anpassen. Die neue URL wurde noch nie geladen, es gibt also keine Cache-Probleme.
 
 ## Funktionsweise
 

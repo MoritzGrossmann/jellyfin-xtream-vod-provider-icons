@@ -12,7 +12,7 @@
     display: inline-block;
     width: 65px;
     height: 50px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/4k.png') center / contain no-repeat;
+    background: url('icons/4k.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
@@ -35,7 +35,7 @@
     display: inline-block;
     width: 71px;
     height: 50px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/full-hd.png') center / contain no-repeat;
+    background: url('icons/full-hd.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
@@ -58,7 +58,7 @@
     display: inline-block;
     width: 180px;
     height: 50px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/netflix.png') center / contain no-repeat;
+    background: url('icons/netflix.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
@@ -81,7 +81,7 @@
     display: inline-block;
     width: 52px;
     height: 50px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/prime-video.png') center / contain no-repeat;
+    background: url('icons/prime-video.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
@@ -104,7 +104,7 @@
     display: inline-block;
     width: 91px;
     height: 50px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/disney-plus.png') center / contain no-repeat;
+    background: url('icons/disney-plus.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
@@ -127,7 +127,7 @@
     display: inline-block;
     width: 98px;
     height: 50px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/apple-tv-plus.png') center / contain no-repeat;
+    background: url('icons/apple-tv-plus.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
@@ -150,7 +150,7 @@
     display: inline-block;
     width: 50px;
     height: 50px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/hbo-max.png') center / contain no-repeat;
+    background: url('icons/hbo-max.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
@@ -173,7 +173,7 @@
     display: inline-block;
     width: 79px;
     height: 50px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/paramount-plus.png') center / contain no-repeat;
+    background: url('icons/paramount-plus.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
@@ -196,7 +196,7 @@
     display: inline-block;
     width: 340px;
     height: 50px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/rtl-plus.png') center / contain no-repeat;
+    background: url('icons/rtl-plus.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
@@ -219,7 +219,7 @@
     display: inline-block;
     width: 163px;
     height: 50px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/joyn.png') center / contain no-repeat;
+    background: url('icons/joyn.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
@@ -242,7 +242,7 @@
     display: inline-block;
     width: 109px;
     height: 50px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/ard.png') center / contain no-repeat;
+    background: url('icons/ard.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
@@ -265,7 +265,7 @@
     display: inline-block;
     width: 84px;
     height: 50px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/zdf.png') center / contain no-repeat;
+    background: url('icons/zdf.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
@@ -288,7 +288,7 @@
     display: inline-block;
     width: 174px;
     height: 50px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/wow.png') center / contain no-repeat;
+    background: url('icons/wow.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
@@ -311,7 +311,7 @@
     display: inline-block;
     width: 50px;
     height: 50px;
-    background: url('https://cdn.jsdelivr.net/gh/MoritzGrossmann/jellyfin-xtream-vod-provider-icons@main/icons/strong8k.png') center / contain no-repeat;
+    background: url('icons/strong8k.png') center / contain no-repeat;
     vertical-align: middle;
     margin-right: 5px;
 }
